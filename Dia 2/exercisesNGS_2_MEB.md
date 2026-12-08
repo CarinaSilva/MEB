@@ -122,13 +122,12 @@ To store millions of alignments, researchers also had to develop new, more pract
  
 
 **Exercise 15** Upload the reference genome "Escherichia coli str. K-12 substr. MG1655, complete genome" from NCBI repository as fasta file. Consider the Trimmomatic on Forward reads (R1 paired) and Trimmomatic on Reverse reads (R2 paired) that you obtained before. Next, perform an alignment with _bwa mem_ of the paired reads (you need to select the option of paired reads) against the reference genome (choose one from history). Set read groups information: Automatically assign ID.
-Leave the rest of the settings on default  Next, download the bam file that was created. Also download the companion bai index file (you need to press on the download icon to have the option to download the bam and the bai files). 
+Leave the rest of the settings on default  
 <br/>
 <br/>
 
 
-**TASK** Let's do the whole process using galaxy. Upload the reference genome NC_000913.3_MG1655.fasta and the paired fastq files SRR1030347_1.fastq.interval.fq and SRR1030347_2.fastq.interval.fq into Galaxy. Check the fastq quality and perform any necessary filtering using trimmomatic or with any of the tools we saw before. Next, perform an alignment with bwa mem of the paired reads (you need to select the option of paired reads) against the reference genome (choose one from history). Next, download the bam file that was created. Also, download the companion bai index file (you need to press on the download icon to have the option to download the bam and the bai files).
-
+**TASK** Let's do the whole process using galaxy. Upload the reference genome NC_000913.3_MG1655.fasta and the paired fastq files SRR1030347_1.fastq.interval.fq and SRR1030347_2.fastq.interval.fq into Galaxy. Check the fastq quality and perform any necessary filtering using trimmomatic or with any of the tools we saw before. Next, perform an alignment with bwa mem of the paired reads (you need to select the option of paired reads) against the reference genome (choose one from history). 
 <br/>
 
 
