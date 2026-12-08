@@ -131,20 +131,6 @@ Leave the rest of the settings on default  Next, download the bam file that was 
 
 <br/>
 
-**NOTE**: Assess how well you achieve the learning outcome. For this, see how well you responded to the different questions during the activities and also make the following questions to yourself.
-
-* Did you broadly understand the challenges of aligning millions of short reads to a genome?
-
-* Did you broadly understand the assumptions underlying the use of burrows-wheeler aligners?
-
-* Could you use bwa to align reads to a reference genome?
-
-* Do you know what is the most common alignment format these aligners use?
-
-* Do you broadly understand the contents of a SAM/BAM file and the difference between SAM and BAM?
-
-<br/>
-
 
 
 **NOTE**:  Assess how well you achieve the learning outcome. For this, see how well you responded to the different questions during the activities and also make the following questions to yourself.
