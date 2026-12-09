@@ -1,18 +1,10 @@
 
 
-**TASK** Let's do the whole process using galaxy. Upload the reference genome NC_000913.3_MG1655.fasta and the paired fastq files SRR1030347_1.fastq.interval.fq and SRR1030347_2.fastq.interval.fq into Galaxy. Check the fastq quality and perform any necessary filtering using trimmomatic or with any of the tools we saw before. Next, perform an alignment with bwa mem of the paired reads (you need to select the option of paired reads) against the reference genome (choose one from history). Next, download the bam file that was created. Also, download the companion bai index file (you need to press on the download icon to have the option to download the bam and the bai files).
-
-Input data
-
-Upload these files with Upload Data:
-
-NC_000913.3_MG1655.fasta (datatype: fasta)
-SRR1030347_1.fastq.interval.fq (datatype: fastqsanger)
-SRR1030347_2.fastq.interval.fq (datatype: fastqsanger)
+**TASK** Let's do the whole process using galaxy. Upload the reference genome NC_000913.3_MG1655.fasta and the paired fastq files SRR1030347_1.fastq.interval.fq and SRR1030347_2.fastq.interval.fq (DNA) into Galaxy. 
 
 Step 1: Quality control 
 Run FastQC on both FASTQ files.
-Open the HTML reports and check Per base sequence quality, Adapter Content and Overrepresented sequences.
+Open the HTML reports and check quality
 
 Step 2: Trimming with Trimmomatic
 Open Trimmomatic.
@@ -50,7 +42,7 @@ Set the output format to SAM.
 Run the tool.
 Rename the output to SRR1030347.alignment.sam if you want to keep the original file name.
 
-Step 7: View and analyse the header
+Step 6: View and analyse the header
 Open the SAM output.
 Find the header lines, which start with @. You can also run Samtools view with the header only option (-H) to produce a file with only the header.
 Answer these questions:
