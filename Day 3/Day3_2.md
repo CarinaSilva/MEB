@@ -77,7 +77,7 @@ You can see an A to C SNP (Single Nucleotide Polymorphism) at position 3846267.
 <details><summary>Click Here to see the answer</summary><p>
 You should see colors in some reads. These colors mean that the fragment lengths (estimated by the distances between the paired reads) are much significantly different to the mean fragment lengths. These are usually an indication of a structural variant (such as a large deletion). In this case, the estimated fragment length is the size of the genome! This is easy to understand if you realize this is a circular genome from a bacteria, and thus it is natural that a read aligning in the "beginning" of the genome may have its pair aligning in the "end" of the genome.
 
-<img src="./Images/L11/igv_sv.png" alt="IGV SV">
+<img src="./Images/Day3_2/igv_sv.png" alt="IGV SV">
 
 </p></details>
 <br/>
